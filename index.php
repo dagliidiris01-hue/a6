@@ -42,53 +42,52 @@
     <!-- Main Content -->
     <main>
         
-        <!-- SECTION 1: 3D MICRO-MECHANICAL HOROLOGY SHOWCASE HERO -->
-        <section class="hero-horology-section">
-            <div class="hero-horology-container">
+        <!-- SECTION 1: RADICAL CHRONOS VAULT HERO CARD -->
+        <section class="hero-chronos-section">
+            <div class="hero-chronos-card reveal-item">
+                <span class="hero-badge">GENEVA SEAL ACCREDITED ATELIER 1888</span>
+                <h1><span class="gradient-text">CHRONOS HOROLOGY VAULT</span> & SWISS ATELIER</h1>
+                <p class="hero-desc">Discover master-crafted Swiss chronometers engineered with floating tourbillon cages, 28,800 vph balance wheel regulation, hand-applied Côtes de Genève finishing, and 72-hour power reserves.</p>
                 
-                <!-- Left Text Column -->
-                <div class="hero-horology-text reveal-item">
-                    <span class="hero-badge">GENEVA SEAL ACCREDITED ATELIER 1888</span>
-                    <h1><span class="gradient-text">Heritage Watch</span> & Fine Swiss Micro-Mechanics</h1>
-                    <p class="hero-desc">Discover master-crafted Swiss chronometers featuring floating tourbillon cages, 28,800 vph balance wheel regulation, hand-applied Côtes de Genève finishing, and 72-hour power reserves.</p>
-                    
-                    <div class="hero-btns" style="justify-content: flex-start; margin-bottom: 2.5rem;">
-                        <a href="collections.html" class="btn btn-primary">Explore Horology Catalog</a>
-                        <a href="#blueprint" class="btn btn-secondary">Caliber Blueprint</a>
-                    </div>
-
-                    <div style="display: flex; gap: 2rem; border-top: 1px solid rgba(212, 175, 55, 0.25); padding-top: 2rem; flex-wrap: wrap;">
-                        <div><strong style="color: var(--color-primary); font-size: 1.6rem; display: block; font-family: var(--font-heading);">28,800 vph</strong> <span style="font-size: 0.8rem; color: var(--color-fg-muted);">Balance Wheel Speed</span></div>
-                        <div><strong style="color: var(--color-primary); font-size: 1.6rem; display: block; font-family: var(--font-heading);">72 Hours</strong> <span style="font-size: 0.8rem; color: var(--color-fg-muted);">Twin Mainspring Reserve</span></div>
-                        <div><strong style="color: var(--color-primary); font-size: 1.6rem; display: block; font-family: var(--font-heading);">COSC</strong> <span style="font-size: 0.8rem; color: var(--color-fg-muted);">Certified +1/-1 sec/day</span></div>
-                    </div>
+                <div class="hero-btns">
+                    <a href="collections.html" class="btn btn-primary">Explore Horology Vault</a>
+                    <a href="#timeline" class="btn btn-secondary">5-Stage Caliber Timeline</a>
                 </div>
 
-                <!-- Right Hero Image Column with Floating COSC Badge -->
-                <div class="hero-horology-image reveal-item">
-                    <div class="hero-horology-img-wrapper">
-                        <img src="img/hero_watch.jpg" alt="Macro photography of Swiss tourbillon watch movement" loading="lazy">
+                <!-- 3-Column Floating Stat Pills -->
+                <div class="hero-stat-grid">
+                    <div class="stat-pill">
+                        <span class="stat-value">28,800 vph</span>
+                        <span class="stat-label">Balance Wheel Speed</span>
                     </div>
-                    
-                    <div class="floating-badge">
-                        <div class="floating-badge-icon">⏱️</div>
-                        <div>
-                            <strong style="color: var(--color-fg); display: block; font-size: 1rem;">COSC Certified</strong>
-                            <span style="font-size: 0.8rem; color: var(--color-primary);">Geneva Seal Atelier #1888</span>
-                        </div>
+                    <div class="stat-pill">
+                        <span class="stat-value">72 Hours</span>
+                        <span class="stat-label">Twin Mainspring Reserve</span>
+                    </div>
+                    <div class="stat-pill">
+                        <span class="stat-value">COSC +1/-1</span>
+                        <span class="stat-label">Chronometer Testing</span>
                     </div>
                 </div>
 
             </div>
         </section>
 
-        <!-- SECTION 2: CONTINUOUS HOROLOGY MARQUEE TICKER BAND -->
+        <!-- SECTION 2: DUAL KINEMATIC MARQUEE TICKER BANDS -->
         <div class="marquee-band">
             <div class="marquee-content">
-                GENEVA SEAL CHRONOMETER /// 28,800 VIBRATIONS PER HOUR /// 72-HOUR POWER RESERVE /// HAND-ENGRAVED MOVEMENT /// COLUMN-WHEEL CHRONOGRAPH ///
+                GENEVA SEAL CHRONOMETER /// TRIPLE-AXIS TOURBILLON /// 72-HOUR POWER RESERVE /// HAND-ENGRAVED MOVEMENT /// COLUMN-WHEEL CHRONOGRAPH ///
             </div>
             <div class="marquee-content">
-                GENEVA SEAL CHRONOMETER /// 28,800 VIBRATIONS PER HOUR /// 72-HOUR POWER RESERVE /// HAND-ENGRAVED MOVEMENT /// COLUMN-WHEEL CHRONOGRAPH ///
+                GENEVA SEAL CHRONOMETER /// TRIPLE-AXIS TOURBILLON /// 72-HOUR POWER RESERVE /// HAND-ENGRAVED MOVEMENT /// COLUMN-WHEEL CHRONOGRAPH ///
+            </div>
+        </div>
+        <div class="marquee-band reverse">
+            <div class="marquee-content reverse-anim">
+                100M WATER RESISTANT /// SYNTHETIC SAPPHIRE GLASS /// 31-JEWEL BEARINGS /// ASTRONOMICAL MOONPHASE /// SWISS HOROLOGY ATELIER ///
+            </div>
+            <div class="marquee-content reverse-anim">
+                100M WATER RESISTANT /// SYNTHETIC SAPPHIRE GLASS /// 31-JEWEL BEARINGS /// ASTRONOMICAL MOONPHASE /// SWISS HOROLOGY ATELIER ///
             </div>
         </div>
 
@@ -125,24 +124,42 @@
             </div>
         </section>
 
-        <!-- SECTION 4: MOVEMENT CALIBER BLUEPRINT & FINISHING SPECS BLOCK -->
-        <section id="blueprint" style="background-color: rgba(5, 9, 20, 0.5); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
+        <!-- SECTION 4: 5-STAGE MECHANICAL WATCHMAKING PROTOCOL TIMELINE -->
+        <section id="timeline" style="background-color: rgba(3, 6, 14, 0.6); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
             <div class="section-title reveal-item" style="text-align: center;">
-                <h2>CALIBER BLUEPRINT & FINISHING SPECS</h2>
-                <p>Inspecting synthetic ruby jewel bearings, hand-beveled anglage, and balance spring regulation.</p>
+                <h2>THE 5-STAGE WATCHMAKING PROTOCOL</h2>
+                <p>The rigorous Swiss manufacturing lifecycle of every Heritage Watch caliber.</p>
             </div>
             
-            <div class="luxury-card manifesto-box reveal-item" style="max-width: 980px; margin: 0 auto; padding: 4rem 3.5rem;">
-                <div style="display: flex; gap: 3.5rem; align-items: center; flex-wrap: wrap;">
-                    <div style="flex: 1; min-width: 300px; height: 380px; border-radius: 16px; overflow: hidden; border: 1px solid var(--color-border);">
-                        <img src="img/craft.jpg" alt="Master watchmaker adjusting balance wheel under microscope" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div style="flex: 1.3; min-width: 300px;">
-                        <span class="hero-badge">HOROLOGY DISCIPLINE</span>
-                        <h3 style="font-size: 2rem; margin-top: 0.5rem; margin-bottom: 1.2rem;">The Côtes de Genève Finishing Protocol</h3>
-                        <p style="color: var(--color-fg-muted); font-size: 1.05rem; line-height: 1.9; margin-bottom: 1.5rem;">"Mass-produced watches use stamped unpolished movement plates hidden behind solid steel backs. At Heritage Watch, every movement plate is hand-engraved with Côtes de Genève parallel wave patterns, hand-beveled anglage edges polished with gentian wood, and set with 31 synthetic ruby jewels visible through sapphire crystal."</p>
-                        <p style="color: var(--color-primary); font-weight: 700; font-family: var(--font-heading); font-size: 0.9rem; letter-spacing: 1.5px;">&mdash; CHIEF WATCHMAKER &bull; GENEVA ATELIER</p>
-                    </div>
+            <div class="protocol-grid reveal-item">
+                <div class="protocol-card">
+                    <div class="protocol-number">01</div>
+                    <h4>CAD Simulation</h4>
+                    <p style="font-size: 0.85rem; color: var(--color-fg-muted); margin-top: 0.5rem;">Micro-mechanical gear teeth torque calculation.</p>
+                </div>
+
+                <div class="protocol-card">
+                    <div class="protocol-number">02</div>
+                    <h4>CNC Mainplate Milling</h4>
+                    <p style="font-size: 0.85rem; color: var(--color-fg-muted); margin-top: 0.5rem;">Precision machining of brass plates to 2-micron tolerance.</p>
+                </div>
+
+                <div class="protocol-card">
+                    <div class="protocol-number">03</div>
+                    <h4>Côtes de Genève</h4>
+                    <p style="font-size: 0.85rem; color: var(--color-fg-muted); margin-top: 0.5rem;">Hand-engraving parallel waves and anglage edges.</p>
+                </div>
+
+                <div class="protocol-card">
+                    <div class="protocol-number">04</div>
+                    <h4>31-Jewel Assembly</h4>
+                    <p style="font-size: 0.85rem; color: var(--color-fg-muted); margin-top: 0.5rem;">Pressing synthetic ruby bearings under microscope.</p>
+                </div>
+
+                <div class="protocol-card">
+                    <div class="protocol-number">05</div>
+                    <h4>15-Day COSC Test</h4>
+                    <p style="font-size: 0.85rem; color: var(--color-fg-muted); margin-top: 0.5rem;">Rate testing across 5 positions and 3 temperatures.</p>
                 </div>
             </div>
         </section>
@@ -313,7 +330,7 @@
         </section>
 
         <!-- SECTION 8: INTERACTIVE ACCORDION FAQ -->
-        <section id="faq" style="background-color: rgba(5, 9, 20, 0.4); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
+        <section id="faq" style="background-color: rgba(3, 6, 14, 0.4); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
             <div class="section-title reveal-item" style="text-align: center;">
                 <h2>FREQUENTLY ASKED QUESTIONS</h2>
                 <p>Everything you need to know about COSC accreditation, service intervals, and international vault delivery.</p>
